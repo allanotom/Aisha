@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Beautiful Aisha 💖</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', serif;
+        }
+        
+        body {
+            background-color: #ffe6f2;
+            color: #a82d6d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            background-image: 
+                radial-gradient(#ffb6c1 1px, transparent 1px),
+                radial-gradient(#ffb6c1 1px, transparent 1px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 850px;
+            width: 100%;
+            background-color: white;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(168, 45, 109, 0.25);
+            overflow: hidden;
+            border: 12px solid #ff66b3;
+            position: relative;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #ff66b3, #e60073);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+            position: relative;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
+            font-family: 'Brush Script MT', cursive;
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            font-weight: 300;
+            opacity: 0.95;
+            font-style: italic;
+        }
+        
+        .heart {
+            color: #ff1a8c;
+            font-size: 1.8rem;
+            animation: heartbeat 1s infinite;
+            display: inline-block;
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+        
+        .content {
+            padding: 45px 35px;
+            text-align: center;
+        }
+        
+        .message {
+            font-size: 1.4rem;
+            line-height: 1.9;
+            margin-bottom: 40px;
+            padding: 0 15px;
+            text-align: left;
+            background-color: #fff9fc;
+            padding: 25px;
+            border-radius: 15px;
+            border-left: 6px solid #ff66b3;
+        }
+        
+        .name {
+            color: #e60073;
+            font-weight: bold;
+            font-size: 1.6rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .my-name {
+            color: #ff3385;
+            font-weight: bold;
+            font-style: italic;
+        }
+        
+        .buttons-container {
+            position: relative;
+            height: 180px;
+            margin: 40px 0;
+        }
+        
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+            position: relative;
+        }
+        
+        .btn {
+            padding: 22px 50px;
+            font-size: 1.6rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            min-width: 240px;
+            justify-content: center;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .yes-btn {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            box-shadow: 0 8px 25px rgba(76, 175, 80, 0.5);
+            z-index: 10;
+        }
+        
+        .yes-btn:hover {
+            background: linear-gradient(135deg, #2E7D32, #1B5E20);
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(76, 175, 80, 0.7);
+        }
+        
+        .no-btn {
+            background: linear-gradient(135deg, #ff6666, #cc0000);
+            color: white;
+            position: absolute;
+            font-size: 0.8rem;
+            padding: 10px 20px;
+            min-width: 100px;
+            transition: all 0.2s;
+            z-index: 15;
+            pointer-events: auto;
+        }
+        
+        .no-btn:hover {
+            background: linear-gradient(135deg, #ff3333, #990000);
+        }
+        
+        .footer {
+            padding: 25px;
+            text-align: center;
+            background-color: #fff0f7;
+            font-style: italic;
+            font-size: 1.2rem;
+            border-top: 3px dotted #ff66b3;
+        }
+        
+        .hearts-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 30px 0 40px;
+            flex-wrap: wrap;
+        }
+        
+        .floating-heart {
+            font-size: 3rem;
+            animation: float 4s ease-in-out infinite;
+            opacity: 0.85;
+            filter: drop-shadow(2px 2px 3px rgba(0,0,0,0.2));
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            33% { transform: translateY(-25px) rotate(10deg); }
+            66% { transform: translateY(-15px) rotate(-10deg); }
+        }
+        
+        /* Delayed animations for multiple hearts */
+        .floating-heart:nth-child(1) { animation-delay: 0s; color: #ff66b3; }
+        .floating-heart:nth-child(2) { animation-delay: 0.8s; color: #ff3385; }
+        .floating-heart:nth-child(3) { animation-delay: 1.6s; color: #e60073; }
+        .floating-heart:nth-child(4) { animation-delay: 2.4s; color: #ff1a8c; }
+        .floating-heart:nth-child(5) { animation-delay: 3.2s; color: #ff99cc; }
+        
+        /* Special styling for the question */
+        .question {
+            font-size: 2.2rem;
+            margin: 25px 0;
+            color: #cc0066;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+            padding: 15px;
+            background: linear-gradient(to right, #ffe6f2, #ffffff, #ffe6f2);
+            border-radius: 15px;
+            display: inline-block;
+        }
+        
+        @media (max-width: 700px) {
+            h1 { font-size: 2.4rem; }
+            .subtitle { font-size: 1.3rem; }
+            .message { font-size: 1.2rem; }
+            .btn { padding: 18px 35px; font-size: 1.4rem; min-width: 200px; }
+            .question { font-size: 1.8rem; }
+            .content { padding: 30px 20px; }
+            .buttons-container { height: 220px; }
+        }
+        
+        /* Romantic background elements */
+        .romantic-element {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.6;
+            z-index: -1;
+        }
+        
+        /* Celebration styles */
+        .celebration {
+            font-size: 5rem;
+            animation: celebrate 1s infinite alternate;
+        }
+        
+        @keyframes celebrate {
+            0% { transform: scale(1) rotate(0deg); }
+            100% { transform: scale(1.2) rotate(10deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Romantic floating elements -->
+    <div class="romantic-element" style="top: 5%; left: 5%;">🌹</div>
+    <div class="romantic-element" style="top: 15%; right: 10%;">💘</div>
+    <div class="romantic-element" style="bottom: 20%; left: 8%;">💕</div>
+    <div class="romantic-element" style="bottom: 10%; right: 5%;">💝</div>
+    
+    <div class="container">
+        <div class="header">
+            <h1><span class="heart">💖</span> For My Aisha <span class="heart">💖</span></h1>
+            <p class="subtitle">The most important question I'll ever ask...</p>
+        </div>
+        
+        <div class="content">
+            <div class="hearts-container">
+                <div class="floating-heart">❤️</div>
+                <div class="floating-heart">💖</div>
+                <div class="floating-heart">💗</div>
+                <div class="floating-heart">💓</div>
+                <div class="floating-heart">💞</div>
+            </div>
+            
+            <p class="message">
+                My dearest <span class="name">Aisha</span>,<br><br>
+                From the moment I met you, my world has been happier and filled with more love than I ever imagined possible. 
+               <br><br>
+                This Valentine's Day, I want to make a memory that will last forever. I want to look back years from now and remember this as the day I officially asked the most amazing woman to be mine.
+            </p>
+            
+            <div class="question">Aisha, will you be my Valentine? 💌</div>
+            
+            <div class="buttons-container">
+                <div class="buttons">
+                    <button class="btn yes-btn" id="yesBtn">
+                        <i class="fas fa-heart"></i> YES! Forever!
+                    </button>
+                    <button class="btn no-btn" id="noBtn">
+                        <i class="fas fa-times"></i> <span id="noText">No</span>
+                    </button>
+                </div>
+            </div>
+            
+            <p style="font-size: 1.2rem; margin-top: 20px; font-style: italic;">
+                With all my love, <span class="my-name">xoxo</span>
+            </p>
+        </div>
+        
+        <div class="footer">
+            <p>No matter what, you'll always have my heart <span class="heart">💘</span></p>
+        </div>
+    </div>
+
+    <script>
+        // Set names
+        document.querySelector('.name').textContent = "Aisha";
+        document.querySelector('.my-name').textContent = "xoxo";
+        
+        // No button escape logic
+        const noBtn = document.getElementById('noBtn');
+        const buttonsContainer = document.querySelector('.buttons-container');
+        let escapeCount = 0;
+        const escapeMessages = [
+            "Are you sure?",
+            "Really sure?",
+            "Think again!",
+            "Last chance!",
+            "You'll break my heart!",
+            "Please?",
+            "I'll be sad!",
+            "Very sad!",
+            "Think of me!",
+            "Don't do this!",
+            "I'm crying!",
+            "You're cruel!"
+        ];
+        
+        noBtn.addEventListener('mouseover', function() {
+            // Make button smaller
+            const currentScale = 1 - (escapeCount * 0.1);
+            noBtn.style.transform = `scale(${Math.max(0.3, currentScale)})`;
+            
+            // Move button randomly
+            const containerRect = buttonsContainer.getBoundingClientRect();
+            const btnRect = noBtn.getBoundingClientRect();
+            
+            const maxX = containerRect.width - btnRect.width;
+            const maxY = containerRect.height - btnRect.height;
+            
+            const randomX = Math.floor(Math.random() * maxX);
+            const randomY = Math.floor(Math.random() * maxY);
+            
+            noBtn.style.position = 'absolute';
+            noBtn.style.left = `${randomX}px`;
+            noBtn.style.top = `${randomY}px`;
+            
+            // Change text after a few escapes
+            if (escapeCount < escapeMessages.length) {
+                document.getElementById('noText').textContent = escapeMessages[escapeCount];
+            }
+            
+            escapeCount++;
+            
+            // Eventually force a yes
+            if (escapeCount > 8) {
+                setTimeout(() => {
+                    noBtn.innerHTML = '<i class="fas fa-heart"></i> Okay, YES!';
+                    noBtn.style.background = 'linear-gradient(135deg, #4CAF50, #2E7D32)';
+                    noBtn.style.color = 'white';
+                    noBtn.style.fontSize = '1rem';
+                    noBtn.style.padding = '15px 30px';
+                    noBtn.style.minWidth = '150px';
+                    noBtn.style.transform = 'scale(1)';
+                    noBtn.style.position = 'static';
+                    noBtn.style.cursor = 'pointer';
+                    
+                    // Change functionality to yes
+                    noBtn.onmouseover = null;
+                    noBtn.onclick = function() {
+                        document.getElementById('yesBtn').click();
+                    };
+                }, 500);
+            }
+        });
+        
+        // Yes button celebration
+        document.getElementById('yesBtn').addEventListener('click', function() {
+            // Create celebration effect
+            const container = document.querySelector('.container');
+            container.innerHTML = `
+                <div class="header" style="background: linear-gradient(135deg, #4CAF50, #2E7D32);">
+                    <h1><span class="heart">🎊</span> SHE SAID YES! <span class="heart">🎊</span></h1>
+                    <p class="subtitle">The Best Day of My Life!</p>
+                </div>
+                <div class="content">
+                    <div class="celebration" style="font-size: 8rem; color: #ff66b3; margin: 20px 0;">💖</div>
+                    <h2 style="color: #e60073; font-size: 2.5rem; margin: 20px 0;">Aisha, you've made me so happy!</h2>
+                    
+                    <p class="message" style="font-size: 1.6rem; font-weight: bold; text-align: center;">
+                        This is the beginning of our beautiful Valentine's story!<br>
+                    </p>
+                    
+                    <div style="margin: 40px 0;">
+                        <div class="floating-heart" style="font-size: 4rem;">❤️</div>
+                        <div class="floating-heart" style="font-size: 4rem;">💖</div>
+                        <div class="floating-heart" style="font-size: 4rem;">💘</div>
+                    </div>
+                    
+                    <p style="font-size: 1.5rem; margin-top: 30px; line-height: 1.8;">
+                        Get ready for the most romantic Valentine's Day ever!<br>
+                        You're my dream come true, Aisha.<br><br>
+                        Love you forever and always,<br>
+                        <span style="font-weight: bold; font-size: 1.8rem; color: #ff3385;">xoxo</span>
+                    </p>
+                </div>
+                <div class="footer">
+                    <p>Our love story continues... <span class="heart">💕</span> Happy Valentine's Day, my love!</p>
+                </div>
+            `;
+            
+            // Add floating hearts celebration
+            for(let i = 0; i < 80; i++) {
+                createFloatingHeart();
+            }
+            
+            // Add romantic music notification
+            setTimeout(() => {
+                alert("💖 Imagine our favorite love song playing right now! 💖");
+            }, 1000);
+        });
+        
+        // Function to create floating hearts for celebration
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            const hearts = ['❤️', '💖', '💗', '💓', '💞', '💕', '💘', '💝'];
+            heart.innerHTML = hearts[Math.floor(Math.random() * hearts.length)];
+            heart.style.position = 'fixed';
+            heart.style.fontSize = Math.random() * 40 + 20 + 'px';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.top = '100vh';
+            heart.style.opacity = '0.8';
+            heart.style.zIndex = '9999';
+            heart.style.pointerEvents = 'none';
+            heart.style.filter = 'drop-shadow(2px 2px 3px rgba(0,0,0,0.3))';
+            
+            document.body.appendChild(heart);
+            
+            // Animate heart floating up
+            const animation = heart.animate([
+                { transform: 'translateY(0) rotate(0deg)', opacity: 0.8 },
+                { transform: `translateY(-${window.innerHeight + 200}px) rotate(${Math.random() * 360}deg)`, opacity: 0 }
+            ], {
+                duration: Math.random() * 4000 + 3000,
+                easing: 'cubic-bezier(0.215, 0.610, 0.355, 1)'
+            });
+            
+            // Remove heart after animation completes
+            animation.onfinish = () => {
+                heart.remove();
+            };
+        }
+        
+        // Add initial floating hearts
+        for(let i = 0; i < 15; i++) {
+            setTimeout(() => createFloatingHeart(), i * 300);
+        }
+    </script>
+</body>
+</html>
